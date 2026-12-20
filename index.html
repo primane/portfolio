@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Priyanka Mane, product manager</title>
+<script>{const R=document.documentElement;let t=null;try{t=localStorage.getItem("pm-theme")}catch(e){}if(t)R.classList.add(t==="dark"?"fd":"fl");if(t?t==="dark":matchMedia("(prefers-color-scheme: dark)").matches)R.classList.add("dk")}</script>
+<meta name="claude:search" content="A personal portfolio website for a technical product manager and agile coach. Visitors read a short intro, key career numbers, AI side projects she built, her way of working, a career timeline, skills and contact links. It looks like a clean engineering spec sheet: cool off-white paper, deep teal, a lime highlight, an orange glow that follows the cursor, a geometric system diagram and monospace labels, paper grain and a floating pill menu, a light and dark switch, a scrolling tools ticker and an animated orbit diagram.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f3f6f5;--card:#ffffff;--deep:#e6eceb;--ink:#0b1416;--mute:#4d5b5d;--soft:#6f7d7f;--teal:#0a6f6b;--tealbg:#0a6f6b;
+--lime:#c6f169;--line:#0b141626;--strong:#0b141670;--pillbg:#ffffffd9;
+--mono:"JetBrains Mono",ui-monospace,monospace;--sans:Sora,system-ui,sans-serif;--rail:56px}
+html:root.dk{color-scheme:dark;--bg:#0b1214;--card:#111b1e;--deep:#0f181b;--ink:#e8efee;--mute:#9aaaa9;--soft:#7a8a89;--teal:#3fc2b8;--tealbg:#13403e;--line:#e8efee26;--strong:#e8efee70;--pillbg:#111b1ed9}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);overflow-x:clip}
+a{color:inherit}
+.mono{font:500 12.5px/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.rail{position:fixed;inset:0 auto 0 0;width:var(--rail);border-right:2px solid var(--teal);display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:18px 0;z-index:5;background:var(--bg)}
+.rail .v{writing-mode:vertical-rl;transform:rotate(180deg)}
+.logo{width:34px;height:34px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font:600 12px var(--mono)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--lime);display:inline-block;box-shadow:0 0 0 3px #c6f16955;margin-right:8px;vertical-align:middle}
+main{margin-left:var(--rail)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,48px)}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid var(--line);gap:12px;flex-wrap:wrap}
+header.top b{font-size:20px}
+header.top nav{display:flex;gap:18px;flex-wrap:wrap}
+header.top nav[hidden]{display:none}
+header.top nav a{text-decoration:none}
+header.top nav a:hover{color:var(--teal)}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px 64px;padding:clamp(56px,9vh,110px) 0 96px;min-height:min(88vh,860px);align-items:center}
+h1{font-size:clamp(34px,5.2vw,64px);line-height:1.04;letter-spacing:-.025em;margin:14px 0 22px;font-weight:600}
+.hh{grid-column:1/-1}.hero .hh h1{margin-bottom:0}
+@media(min-width:901px){.l1{white-space:nowrap}}
+figure.fig{margin:0}figure.fig figcaption{font-size:14.5px;color:var(--soft);margin-top:10px;max-width:46ch}
+h1 em{font-style:normal;background:var(--lime);color:#0b1416;padding:0 .12em;border-radius:3px}
+.lede{font-size:17.5px;max-width:58ch;color:var(--mute)}
+.lede strong{color:var(--ink);font-weight:600}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0}
+.tags span{border:1px solid var(--strong);padding:4px 10px;border-radius:3px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:4px;font:500 14px var(--mono);text-decoration:none;border:1.5px solid var(--ink)}
+.btn.p{background:var(--teal);border-color:var(--teal);color:#fff}
+.btn:hover{transform:translateY(-1px)}
+:root.dk .btn.p:not(.contact .btn){color:#0b1416}
+:root.dk .pill a.on,:root.dk .pill a:hover{color:#0b1416}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+svg.sys{width:100%;height:auto;display:block}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats div{padding:26px 20px;border-left:1px solid var(--line)}
+.stats div:first-child{border-left:0;padding-left:0}
+.stats b{display:block;font-size:clamp(30px,3.6vw,44px);font-weight:600;letter-spacing:-.02em;color:var(--teal)}
+section{padding:88px 0 20px}
+.sh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:end;margin-bottom:40px}
+h2{font-size:clamp(32px,4.2vw,50px);line-height:1.05;letter-spacing:-.02em;margin:10px 0 0;font-weight:600}
+.sh p{color:var(--mute);margin:0;max-width:52ch}
+.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.pj{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:28px;display:flex;flex-direction:column;gap:14px}
+.pj.big{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;background:var(--tealbg);color:#fff;border:0}
+.pj.big .mono,.pj.big p{color:#d7ecea}
+.pj h3{font-size:26px;line-height:1.15;margin:0;font-weight:600;letter-spacing:-.01em}
+.pj p{margin:0;color:var(--mute)}
+.pj ul{margin:0;padding-left:18px;color:var(--mute)}
+.pj.big ul{color:#d7ecea}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
+.chips span{font:500 11.5px var(--mono);padding:4px 8px;border-radius:3px;background:var(--deep);color:var(--ink)}
+.pj.big .chips span{background:#ffffff1f;color:#fff}
+.pj a.lk{font:500 13px var(--mono);color:var(--teal);text-decoration:none}
+.pj.big a.lk{color:var(--lime)}
+.pj.soon{border-style:dashed;background:transparent;justify-content:center}
+.flow{display:grid;gap:10px;align-content:center}
+.flow div{background:#ffffff14;border:1px solid #ffffff30;border-radius:4px;padding:12px 14px;font:13px/1.4 var(--mono)}
+.flow div b{color:var(--lime);font-weight:500}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--ink)}
+.steps div{padding:22px 20px 0 0}
+.steps h3{font-size:21px;margin:10px 0 8px;font-weight:600}
+.steps p{margin:0;color:var(--mute);font-size:15.5px}
+.tl{border-top:1px solid var(--line)}
+.tl .r{display:grid;grid-template-columns:170px minmax(0,1fr) minmax(0,1.3fr);gap:24px;padding:24px 0;border-bottom:1px solid var(--line)}
+.tl h3{margin:0;font-size:19px;font-weight:600}
+.tl p{margin:0;color:var(--mute);font-size:15.5px}
+.tl .r b{color:var(--teal);font-weight:600}
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.sk{border-top:2px solid var(--teal);padding-top:16px}
+.sk h3{margin:8px 0 14px;font-size:20px;font-weight:600}
+.sk ul{list-style:none;padding:0;margin:0}
+.sk li{padding:9px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.certs{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.certs span{border:1.5px solid var(--teal);color:var(--teal);padding:8px 12px;border-radius:4px;font:500 13px var(--mono)}
+.contact{background:var(--tealbg);color:#fff;margin-top:100px;padding-bottom:70px}
+.contact .wrap{padding-top:80px;padding-bottom:40px}
+.contact h2{font-size:clamp(36px,5vw,64px);max-width:16ch}
+.contact h2 em{font-style:normal;color:var(--lime)}
+.contact p{color:#d7ecea;max-width:54ch;font-size:17px}
+.contact .btn{border-color:#fff;color:#fff}
+.contact .btn.p{background:var(--lime);border-color:var(--lime);color:#0b1416}
+.contact .mono{color:#b9dcd9}
+footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid #ffffff30;margin-top:64px;padding-top:20px}
+@media(max-width:900px){.hero,.sh,.pj.big{grid-template-columns:minmax(0,1fr)}.projects,.skills{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:20px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats div:nth-child(3){border-left:0;padding-left:0}.tl .r{grid-template-columns:minmax(0,1fr);gap:6px}header.top nav{display:none}}
+@media(max-width:600px){:root{--rail:0px}.rail{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+.spot{position:fixed;left:0;top:0;width:52px;height:52px;border-radius:50%;background:#e0784f8c;filter:blur(20px);pointer-events:none;z-index:1;opacity:0;transition:opacity .3s}
+.scrollbtn{position:absolute;left:50%;bottom:-8px;transform:translateX(-50%);width:52px;height:52px;border-radius:50%;border:1.5px solid var(--ink);display:grid;place-items:center;text-decoration:none;font-size:20px;background:var(--bg);animation:b 2.2s ease-in-out infinite}
+.scrollbtn:hover{background:var(--teal);color:#fff;border-color:var(--teal)}@keyframes b{50%{translate:0 6px}}
+.hero{position:relative}
+@media(hover:none){.spot{display:none}}
+.grain{position:fixed;inset:0;pointer-events:none;z-index:40;opacity:.22;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+:root.dk .grain{mix-blend-mode:screen;opacity:.08}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s cubic-bezier(.23,1,.32,1),transform .8s cubic-bezier(.23,1,.32,1)}
+.rv.in{opacity:1;transform:none}
+.pill{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:30;display:flex;gap:4px;padding:6px;border-radius:999px;background:var(--pillbg);backdrop-filter:blur(12px);box-shadow:0 10px 30px #0b141626,0 0 0 1px var(--line)}
+.pill a{padding:10px 16px;border-radius:999px;text-decoration:none;font:500 14px var(--sans);white-space:nowrap}
+.pill a:hover,.pill a.on{background:var(--teal);color:#fff}
+@media(max-width:600px){.pill{bottom:12px;max-width:calc(100% - 20px);overflow-x:auto}.pill a{padding:10px 12px;font-size:13px}}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
+.ps{font-size:14.5px;max-width:58ch;color:var(--soft);font-style:italic;margin-top:-4px}
+.hr{display:flex;align-items:center;gap:16px}
+.tt{width:44px;height:44px;border-radius:999px;border:1px solid var(--strong);background:var(--card);color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.tt:hover{border-color:var(--teal);color:var(--teal)}.tt:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
+.tt .moon{display:none}:root.dk .tt .sun{display:none}:root.dk .tt .moon{display:block}
+.spin{transform-box:view-box;transform-origin:255px 230px;animation:spin 24s linear infinite}.spin.rev{animation-direction:reverse;animation-duration:40s}.spin.fast{animation-duration:8s}
+@keyframes spin{to{rotate:360deg}}
+.beat{transform-box:fill-box;transform-origin:center;animation:beat 2.6s ease-in-out infinite}@keyframes beat{50%{scale:1.12}}
+.drift{animation:drift 6s ease-in-out infinite}@keyframes drift{50%{translate:6px -8px}}
+.cd{animation:cd 4.5s cubic-bezier(.23,1,.32,1) infinite both}@keyframes cd{0%{opacity:0;translate:-14px 0}12%,80%{opacity:1;translate:0 0}100%{opacity:0}}
+.blink{animation:pulse_ 1.4s steps(2) infinite}@keyframes pulse_{50%{opacity:.2}}
+.tick{overflow:hidden;border-bottom:1px solid var(--line);padding:16px 0;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.tk{display:flex;gap:40px;width:max-content;animation:tk 38s linear infinite;font:500 13px var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--mute)}
+.tk span::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--teal);margin-right:12px;vertical-align:middle}
+.tick:hover .tk{animation-play-state:paused}@keyframes tk{to{translate:-50% 0}}
+.pulse{animation:p 2.4s ease-in-out infinite}@keyframes p{50%{opacity:.35}}
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<nav class="pill" id="pill"><a href="#work">Projects</a><a href="#method">Approach</a><a href="#journey">Journey</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<div class="spot" id="spot" aria-hidden="true"></div>
+<aside class="rail" aria-hidden="true">
+  <div class="logo">PM</div>
+  <div class="mono v"><span class="dot"></span>Build passing</div>
+</aside>
+<main>
+<div class="wrap">
+  <header class="top">
+    <b>Priyanka Mane</b>
+    <div class="hr"><span class="mono"><span class="dot pulse"></span>Ingolstadt, DE</span>
+      <button id="tt" class="tt" type="button" aria-label="Switch light or dark mode"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><g class="sun"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g><path class="moon" d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg></button></div>
+    <nav class="mono" hidden><a href="#work">Projects</a><a href="#method">Approach</a><a href="#journey">Journey</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+  </header>
+
+  <div class="hero">
+    <div class="hh">
+      <div class="mono">Product manager · Agile coach · AI builder</div>
+      <h1><span class="l1">I turn messy requirements into</span><br><em>systems that ship.</em></h1>
+    </div>
+    <div>
+      <p class="lede">7+ years in IT, now leading Remote Access Service at Enterprise IT, AUDI AG: secure access infrastructure, cloud migration, agile transformation. After hours I build my own AI tools, because the best way to manage tech is to understand how it's made.</p>
+      <p class="ps">P.S. I've planned trips through 53+ countries without going over budget or taking 4 weeks off at a stretch, so your roadmap doesn't scare me.</p>
+      <div class="tags mono"><span>SAFe POPM</span><span>PSM I</span><span>AI Builder</span><span>AI Fluent</span><span>EU citizen</span></div>
+      <div class="cta">
+        <a class="btn p" href="#work">See what I built →</a>
+        <a class="btn" href="https://www.linkedin.com/in/manep">LinkedIn ↗</a>
+      </div>
+    </div>
+    <figure class="fig"><svg class="sys" viewBox="0 0 520 460" role="img" aria-label="Diagram: messy inputs flow through a system into organised outputs">
+      <g fill="none" stroke="var(--strong)" stroke-width="1">
+        <path d="M40 420 H500 M40 420 V40"/>
+        <path d="M40 330 H500 M40 240 H500 M40 150 H500" stroke="var(--line)" stroke-dasharray="3 5"/>
+      </g>
+      <g class="drift" fill="none" stroke="var(--ink)" stroke-width="1.2" opacity=".55">
+        <path d="M70 110 l22 -14 M80 140 l30 8 M62 180 l26 -10 M95 205 l-14 22 M74 260 l30 -6"/>
+      </g>
+      <text x="58" y="300" font-family="JetBrains Mono" font-size="11" fill="var(--mute)">MESSY REQUIREMENTS</text>
+      <path d="M140 170 C 200 170, 200 230, 255 230" stroke="var(--teal)" stroke-width="1.5" fill="none"/>
+      <circle cx="255" cy="230" r="62" fill="none" stroke="var(--teal)" stroke-width="1.5"/>
+      <circle class="spin" cx="255" cy="230" r="96" fill="none" stroke="var(--teal)" stroke-width="1" stroke-dasharray="3 7" opacity=".55"/>
+      <circle class="spin rev" cx="255" cy="230" r="128" fill="none" stroke="var(--ink)" stroke-width=".8" stroke-dasharray="1 9" opacity=".4"/>
+      <circle class="beat" cx="255" cy="230" r="26" fill="var(--teal)"/>
+      <g class="spin fast"><circle cx="255" cy="134" r="6" fill="var(--lime)"/></g>
+      <circle r="4" fill="var(--lime)" class="mv"><animateMotion dur="2.6s" repeatCount="indefinite" path="M140 170 C 200 170, 200 230, 255 230"/></circle>
+      <circle r="3.5" fill="var(--teal)" class="mv"><animateMotion dur="1.3s" begin=".9s" repeatCount="indefinite" path="M317 230 H360"/></circle>
+      <text x="255" y="350" text-anchor="middle" font-family="JetBrains Mono" font-size="11" fill="var(--mute)">AGILE + AI</text>
+      <path d="M317 230 H360" stroke="var(--teal)" stroke-width="1.5"/>
+      <g class="cd" style="animation-delay:0s"><rect x="360" y="150" width="130" height="34" rx="3" fill="var(--lime)"/><text x="372" y="172" font-family="JetBrains Mono" font-size="11" fill="#0b1416">ACTION · HIGH</text></g>
+      <g class="cd" style="animation-delay:.5s"><rect x="360" y="194" width="130" height="34" rx="3" fill="none" stroke="var(--ink)" stroke-width="1.2"/><text x="372" y="216" font-family="JetBrains Mono" font-size="11" fill="var(--ink)">ACTION · MED</text></g>
+      <g class="cd" style="animation-delay:1s"><rect x="360" y="238" width="130" height="34" rx="3" fill="none" stroke="var(--ink)" stroke-width="1.2"/><text x="372" y="260" font-family="JetBrains Mono" font-size="11" fill="var(--ink)">ACTION · LOW</text></g>
+      <rect x="360" y="282" width="90" height="34" rx="3" fill="none" stroke="var(--ink)" stroke-width="1.2" stroke-dasharray="4 4" class="blink"/>
+      <text x="360" y="345" font-family="JetBrains Mono" font-size="11" fill="var(--mute)">SHIPPED ON TIME</text>
+    </svg><figcaption>Escalations, incidents and requests go in. A clear agile process, boosted by AI, sorts them. Prioritised work ships on time.</figcaption></figure>
+    <a class="scrollbtn" href="#stats" aria-label="Scroll to next section">↓</a>
+  </div>
+
+  <div class="stats" id="stats"></div>
+  <div class="tick" aria-hidden="true"><div class="tk" id="tk"></div></div>
+
+  <section id="work">
+    <div class="sh">
+      <div><div class="mono">Side projects</div><h2>Tools I built to fix my own problems.</h2></div>
+      <p>I'm a PM who codes enough to be dangerous. Each one started with a real annoyance from my work, was scoped like a product, and shipped with tests and security checks.</p>
+    </div>
+    <div class="projects" id="projects"></div>
+  </section>
+
+  <section id="method">
+    <div class="sh">
+      <div><div class="mono">How I work</div><h2>Structure is a kindness to the team.</h2></div>
+      <p>Same loop whether it's a remote-access platform for thousands of users or a weekend app.</p>
+    </div>
+    <div class="steps" id="steps"></div>
+  </section>
+
+  <section id="journey">
+    <div class="sh">
+      <div><div class="mono">Journey</div><h2>From data analyst to service lead.</h2></div>
+      <p>Came to Germany as a student, worked my way from Werkstudent to leading critical infrastructure projects.</p>
+    </div>
+    <div class="tl" id="tl"></div>
+  </section>
+
+  <section id="skills">
+    <div class="sh">
+      <div><div class="mono">Skills</div><h2>What I use, and how often.</h2></div>
+      <p>German B2 (telc) · English C1 (IELTS) · travelled and planned trips across 53+ countries.</p>
+    </div>
+    <div class="skills" id="sk"></div>
+    <div class="certs" id="certs"></div>
+  </section>
+</div>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="mono">Open to: Product manager · Technical PM · Agile coach roles</div>
+    <h2>Got a project held together by <em>spreadsheets and hope?</em></h2>
+    <p>I'd love to hear about it. Find me on LinkedIn or GitHub.</p>
+    <div class="cta">
+      <a class="btn p" href="https://www.linkedin.com/in/manep">Connect on LinkedIn ↗</a>
+      <a class="btn" href="https://github.com/primane">GitHub ↗</a>
+    </div>
+    <footer class="mono"><span>© 2026 Priyanka Mane</span><span><span class="dot"></span>All systems nominal</span></footer>
+  </div>
+</section>
+</main>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const sp=$('spot');if(!matchMedia('(prefers-reduced-motion:reduce)').matches){addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;sp.style.opacity=1;sp.style.transform=`translate(${e.clientX-26}px,${e.clientY-26}px)`});document.addEventListener('pointerleave',()=>sp.style.opacity=0)}
+const stats=[["7+","years leading IT projects"],["€100K","dev costs saved"],["26%","lower implementation cost"],["95%","milestones on time"]];
+$('stats').innerHTML=stats.map(([n,l])=>`<div><b>${n}</b><span class="mono">${l}</span></div>`).join('');
+
+const pj=[
+ {big:1,tag:"Project 01 · AI app",t:"Retro → Actions",d:"Paste messy sprint-retro notes and get a prioritised action list: owner role, priority and due date. Built because retros kept ending with “someone should look at this”.",
+  pts:["Prompt written like acceptance criteria, model returns strict JSON","Python validates every field, keeps due dates in range","Pre-commit secret scanning, bandit and pip-audit"],
+  chips:["Python","Streamlit","LLM API","pandas"],link:["github.com/primane/retro-to-actions","https://github.com/primane/retro-to-actions"]},
+ {tag:"Project 02 · Web app",t:"Moment catcher",d:"Catch small work wins in ten seconds, by typing or speaking, so real stories are ready for interviews and posts.",
+  pts:["One HTML file, no framework, no backend","Private by design: data stays in your browser","Voice input with the built-in speech API"],
+  chips:["JavaScript","HTML/CSS","Web Speech API","GitHub Pages","Idea management"],link:["github.com/primane","https://github.com/primane"]},
+ {tag:"Project 03 · AI workflow",t:"Content system",d:"An AI pipeline that takes me from idea to published reel or carousel, with a dashboard to track what works per format.",
+  pts:["Custom Claude skills for scripts, edits and carousels","Video editing automated from raw footage","Performance data feeds the next ideas"],
+  chips:["Claude Code","Agent skills","Automation","Analytics","Data management","Systems Thinking"]},
+ {soon:1,tag:"Project 04",t:"Next build in progress",d:"Shipping more soon. Watch this space."}
+];
+$('projects').innerHTML=pj.map(p=>p.soon?`<article class="pj soon"><div class="mono">${p.tag}</div><h3>${p.t}</h3><p>${p.d}</p></article>`:
+ p.big?`<article class="pj big"><div style="display:flex;flex-direction:column;gap:14px"><div class="mono">${p.tag}</div><h3>${p.t}</h3><p>${p.d}</p><div class="chips">${p.chips.map(c=>`<span>${c}</span>`).join('')}</div>${p.link?`<a class="lk" href="${p.link[1]}">${p.link[0]} ↗</a>`:''}</div>
+ <div class="flow"><div><b>IN</b> · “deploys slow again, someone should check the pipeline…”</div>${p.pts.map((x,i)=>`<div><b>0${i+1}</b> · ${x}</div>`).join('')}<div><b>OUT</b> · Fix deploy pipeline · DevOps lead · High · in 3 days</div></div></article>`:
+ `<article class="pj"><div class="mono">${p.tag}</div><h3>${p.t}</h3><p>${p.d}</p><ul>${p.pts.map(x=>`<li>${x}</li>`).join('')}</ul><div class="chips">${p.chips.map(c=>`<span>${c}</span>`).join('')}</div>${p.link?`<a class="lk" href="${p.link[1]}">${p.link[0]} ↗</a>`:''}</article>`).join('');
+
+const steps=[["Observe","Sit with the people who feel the pain. Find the real bottleneck, not the loudest one."],["Spec","Write the problem, rules and success measure down before anyone builds."],["Ship","Small increments, visible progress, risks escalated early, not late."],["Measure","Numbers decide the next sprint: cost, delay, satisfaction."]];
+$('steps').innerHTML=steps.map(([h,p],i)=>`<div><div class="mono">Step ${i+1}</div><h3>${h}</h3><p>${p}</p></div>`).join('');
+
+const tl=[
+ ["Dec 2022 – now","Service Lead & Agile Coach","AUDI AG","Secure IAM infrastructure (CyberArk) with <b>50%</b> disaster-risk reduction, Citrix AD migration, <b>26%</b> lower implementation cost, <b>25%</b> team productivity gain as agile coach."],
+ ["2018 – 2022","Project Manager, App Development & LCM","AUDI AG","Treasury digitalisation rollout with <b>95%</b> of milestones on time and status reporting to the CIO. Piloted the department's waterfall-to-agile shift, saved <b>€100K</b> in development costs."],
+ ["2018","Product Owner Support","msg systems AG","Backlog, sprint planning and feature priorities for an Angular product, launched on schedule."],
+ ["2017 – 2018","Data Analyst, Logistics","Schaeffler AG & Co. KG","Python tool that turned scanned PDFs into data frames, saving <b>20+ hours</b> a month."],
+ ["2016 – 2019","MSc International Information Systems","FAU Erlangen-Nuremberg","After a BEng in Electronics & Telecommunications, IIIT Pune."]
+];
+$('tl').innerHTML=tl.map(([d,r,c,t])=>`<div class="r"><div class="mono">${d}</div><div><h3>${r}</h3><div class="mono" style="margin-top:4px">${c}</div></div><p>${t}</p></div>`).join('');
+
+const sk=[["Daily at work",["Scrum, SAFe, Kanban","Stakeholder & escalation management","Roadmaps & budget control","Jira, Confluence, Azure DevOps, Miro","Identity & access management","IT security process clearance"]],
+ ["Build with",["Python & pandas","Streamlit","LLM APIs & prompt design","AI-assisted app building","Claude Code & agent skills"]],
+ ["Analyse with",["Tableau","Power BI","Matplotlib & Seaborn","KPI reporting","Process mapping"]]];
+$('sk').innerHTML=sk.map(([h,l])=>`<div class="sk"><div class="mono">${l.length} skills</div><h3>${h}</h3><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+$('certs').innerHTML=["SAFe POPM","SAFe Agilist","SAFe Scrum Master","Professional Scrum Master I"].map(c=>`<span>✓ ${c}</span>`).join('');
+const tools=["Scrum","SAFe","Kanban","Jira","Confluence","Azure DevOps","CyberArk IAM","Python","Streamlit","LLM APIs","Claude Code","Tableau","Power BI","Miro"];
+$('tk').innerHTML=[...tools,...tools].map(t=>`<span>${t}</span>`).join('');
+const R=document.documentElement,mq=matchMedia('(prefers-color-scheme: dark)');
+const isDk=()=>R.classList.contains('fd')?true:R.classList.contains('fl')?false:R.dataset.theme?R.dataset.theme==='dark':mq.matches;
+const sync=()=>R.classList.toggle('dk',isDk());sync();mq.addEventListener('change',sync);
+new MutationObserver(sync).observe(R,{attributes:true,attributeFilter:['data-theme']});
+$('tt').addEventListener('click',()=>{const t=isDk()?'light':'dark';R.classList.remove('fd','fl');R.classList.add(t==='dark'?'fd':'fl');sync();try{localStorage.setItem('pm-theme',t)}catch(e){}});
+if(matchMedia('(prefers-reduced-motion:reduce)').matches)document.querySelectorAll('.mv').forEach(e=>e.remove());
+const els=document.querySelectorAll('.hero>div>*,.hero .fig,.stats>div,.sh,.pj,.steps>div,.tl .r,.sk,.certs,.contact .wrap>*');
+els.forEach((e,i)=>{e.classList.add('rv');e.style.transitionDelay=(e.closest('.hero')?i*80:0)+'ms'});
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+els.forEach(e=>io.observe(e));
+const links=[...document.querySelectorAll('#pill a')];
+const so=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.hash==='#'+x.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('section[id]').forEach(x=>so.observe(x));
+}
+</script>
+</body>
+</html>
