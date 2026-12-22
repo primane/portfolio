@@ -260,7 +260,10 @@ const pj=[
  {tag:"Project 03 · AI workflow",t:"Content system",d:"An AI pipeline that takes me from idea to published reel or carousel, with a dashboard to track what works per format.",
   pts:["Custom Claude skills for scripts, edits and carousels","Video editing automated from raw footage","Performance data feeds the next ideas"],
   chips:["Claude Code","Agent skills","Automation","Analytics","Data management","Systems Thinking"]},
- {soon:1,tag:"Project 04",t:"Next build in progress",d:"Shipping more soon. Watch this space."}
+ {tag:"Project 04 · Live web app",t:"FlagJar",d:"A scratch-off world map for real explorers. Scratch the gold off every country you've been to and watch your count climb towards 197.",
+  pts:["Trips, cities, a bucket list and a travel race with friends","Year Wrapped: turns your trips into a 3D globe video, and your photos never leave your device","Security rules enforced in the database, plus a secret scan before every commit"],
+  chips:["AI-assisted build","Product design","Privacy by design","Early testing"],link:["flagjar.com","https://flagjar.com"]},
+ {soon:1,tag:"Project 05",t:"Next build in progress",d:"Shipping more soon. Watch this space."}
 ];
 $('projects').innerHTML=pj.map(p=>p.soon?`<article class="pj soon"><div class="mono">${p.tag}</div><h3>${p.t}</h3><p>${p.d}</p></article>`:
  p.big?`<article class="pj big"><div style="display:flex;flex-direction:column;gap:14px"><div class="mono">${p.tag}</div><h3>${p.t}</h3><p>${p.d}</p><div class="chips">${p.chips.map(c=>`<span>${c}</span>`).join('')}</div>${p.link?`<a class="lk" href="${p.link[1]}">${p.link[0]} ↗</a>`:''}</div>
